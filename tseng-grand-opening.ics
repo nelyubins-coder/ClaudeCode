@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar//EN
+BEGIN:VEVENT
+DTSTART:20260414T120000
+DTEND:20260414T180000
+SUMMARY:Tseng Plastic Surgery — Grand Opening
+LOCATION:35 112th Ave NE, Bellevue, WA 98004 (Broadstone Savoie)
+DESCRIPTION:Grand opening of Tseng Plastic Surgery at Broadstone Savoie community. Prizes & light snacks. Go check them out & say hello!
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
